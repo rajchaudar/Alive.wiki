@@ -1,5 +1,3 @@
-# Alive Wiki
-
 ## Welcome to the Alive Wiki!
 
 Alive is a Python-based solution to keep your backend (such as those deployed on Render) awake by periodically pinging its endpoints. This prevents unwanted sleep mode and long cold starts, ensuring your service is always ready to respond.
